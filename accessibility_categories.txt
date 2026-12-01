@@ -1,0 +1,76 @@
+ACCESSIBILITY CATEGORIES
+
+Job accessibility
+
+Job accessibility estimates how many jobs can be reached by car, giving less
+weight to jobs that take longer to reach. The "all" category includes every
+job sector, so it should not be added to the sector-specific categories.
+
+all
+  Jobs in every economic sector.
+
+manufacture
+  Jobs that transform raw materials or components into manufactured products.
+
+construction
+  Jobs involved in building construction, civil engineering, and specialized
+  construction trades.
+
+logistics
+  Jobs in transportation, warehousing, postal services, and related logistics
+  activities.
+
+commerce
+  Jobs in wholesale and retail trade.
+
+business_services
+  Jobs in information, finance, insurance, real estate, professional and
+  technical services, company management, and administrative support.
+
+care_education_health
+  Jobs in education, healthcare, and social assistance.
+
+local_services
+  Jobs in arts, entertainment, recreation, accommodation, food services,
+  repair, personal services, and similar local activities.
+
+
+Service accessibility
+
+Service accessibility estimates how much service capacity residents can reach
+by car. Nearby services receive more weight than distant services, and capacity
+is adjusted for the population that may compete for the same service.
+
+groceries
+  Access to grocery stores, supermarkets, and similar food retailers. Capacity
+  is represented by the number of workers.
+
+pharmacies
+  Access to pharmacies. Capacity is represented by the number of workers.
+
+childcare
+  Access to childcare services. Capacity is compared with the population of
+  children from birth through age five.
+
+primary_schools
+  Access to primary schools. Capacity is compared with the population aged
+  six through eleven.
+
+secondary_schools
+  Access to secondary and upper-secondary schools. Capacity is compared with
+  the population aged twelve through fourteen.
+
+primary_healthcare
+  Access to first-contact medical services such as general, family, and
+  outpatient medical care. Capacity is represented by the number of workers.
+
+hospitals
+  Access to hospitals. Capacity is represented by the number of workers.
+
+public_parks
+  Access to publicly accessible parks. Capacity is represented by park area;
+  parks marked private, closed, or customer-only are excluded.
+
+Higher values always mean greater accessibility. Values from different
+categories are not directly interchangeable because their capacity units,
+target populations, and travel-time assumptions differ.

@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+coverage.xml
+.coverage
+.env
+.accessibility-work/
+cache/
+
+# Virtual environments
+.venv
+
+# User-supplied OpenStreetMap extracts
+data/*.osm.pbf
